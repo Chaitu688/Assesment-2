@@ -1,0 +1,98 @@
+body {
+    background-color: #f19aa2;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+    margin: 0;
+}
+
+.container {
+    width: 900px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.form-row {
+    display: flex;
+    margin-bottom: 20px;
+    align-items: flex-start;
+}
+
+label {
+    width: 200px;
+    font-weight: bold;
+    font-size: 18px;
+    padding-top: 8px;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+input[type="date"], 
+input[type="tel"], 
+select, 
+textarea {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    font-size: 16px;
+}
+
+.input-group {
+    display: flex;
+    flex: 1;
+    gap: 10px;
+}
+
+.tel-group {
+    display: flex;
+    flex: 1;
+}
+
+.prefix {
+    background: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-right: none;
+}
+
+.option-group {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-top: 8px;
+}
+
+.light {
+    font-weight: bold;
+    width: auto;
+    padding-top: 0;
+    font-size: 18px;
+}
+
+.file-input {
+    flex: 1;
+    background-color: #ebc0c5; 
+    padding: 10px;
+    border: 1px solid #db9ea6;
+}
+
+.btn-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+button {
+    padding: 8px 30px;
+    font-size: 18px;
+    background-color: #f0f0f0;
+    border: 1px solid #333;
+    cursor: pointer;
+}
